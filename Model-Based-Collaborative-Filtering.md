@@ -1,6 +1,5 @@
-**Model Based Collaborative Filtering**
 
-Matrix Factorization
+**Matrix Factorization**
 In this approach we use Matrix Factorization to solve the problem of estimating the unknown rating values. Using matrix factorization we try to obtain latent vectors which can be used to estimate the values in the rating matrix. Consider a rating matrix R. R is matrix of size m x n. We express R using latent vectors U and V as shown below:
                                        R ~ UV^T
 
