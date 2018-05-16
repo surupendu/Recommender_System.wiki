@@ -1,1 +1,1 @@
-Welcome to the Recommender_System wiki!
+In this Page all concepts of Recommender Systems will be added. And I will try to explain them in a simple manner
